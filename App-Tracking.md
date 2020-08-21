@@ -4,10 +4,17 @@ Organization has a few functions to create and ban an app
 
          ACTION banapp(name appname);
 ```
+Requires org owner permission
+
 And one action for app use
 ```
          ACTION appuse(name appname, name account);
 ```
+Requires 'account' permission
+
+So this action is best to append to some other action, ie transactions. 
+
+There's no effect of calling it more than 1x per day. 
 
 Steps to start tracking app use
 1. * Create an org account if you don't have one
