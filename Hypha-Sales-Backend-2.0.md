@@ -12,3 +12,7 @@ This will remove a lot of manual digging for errors in case something goes wrong
 - Change the redis keys in case we run on the same redis server as Seeds sale
 - Create different API machine endpoint, sale-api.hypha.earth
 
+### Hypha Sale deltas
+- New BTC derivation address
+- Test new BTC derivation address
+- new EOS receiving account - not thehyphabank since that is for the Seeds sale. Mirror thehyphabank permissions.
